@@ -1,0 +1,8 @@
+{
+  "name": "todo",
+  "version": "1.1.0",
+  "exec": "./todo.py",
+  "language": "python",
+  "description": "Interactive local todo dashboard for zot",
+  "enabled": true
+}
